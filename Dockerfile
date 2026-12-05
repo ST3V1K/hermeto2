@@ -1,6 +1,6 @@
-FROM registry.access.redhat.com/ubi10@sha256:454c3b22fd9dc97859df5a6bce662da1af5e3cf18313ef034190de3759392add AS ubi
-FROM mirror.gcr.io/library/golang:1.27.1-alpine AS golang
-FROM mirror.gcr.io/library/node:24.21-bookworm-slim AS node
+FROM registry.access.redhat.com/ubi10@sha256:63cb75cb0df7775e722843be050ed2cbd8dd8871d15dfd759b8c5014a42f62f0 AS ubi
+FROM mirror.gcr.io/library/golang:1.27.4-alpine AS golang
+FROM mirror.gcr.io/library/node:24.23-bookworm-slim AS node
 FROM mirror.gcr.io/library/rust:1.97.1-slim-bookworm AS rust
 
 ########################
